@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Faireez is a technology company that provides a platform for managing and automating business processes. The company focuses on delivering API-driven solutions that enable enterprises to integrate, orchestrate, and monitor their workflows across various services. Faireez aims to simplify complex operations by offering a unified interface, robust documentation, and developer-friendly tools. While detailed public information is limited, the company positions itself as a facilitator of digital transformation for its clients, emphasizing scalability, security, and ease of use in its offerings.
+Faireez provides a tech‑enabled, subscription‑based housekeeping service for multifamily residential buildings. Founded in 2023, it digitizes daily chores by assigning dedicated “fairies” to each building, offering hotel‑level cleaning on a per‑task pricing model. The platform combines AI, data‑science and a modular service architecture to deliver transparent, affordable, on‑demand cleaning for residents while giving property managers a revenue‑share and higher tenant retention. Operating in major US and European cities, Faireez aims to redefine urban housekeeping with a chores‑free lifestyle.
 
-**Areas:** Company · Housekeeping · Automation · SaaS · RealEstate
+**Areas:** Company · Housekeeping · Subscription · Real Estate · AI
 
 ## Faireez on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Faireez is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [Faireez API](https://apis.io/apis/faireez/faireez-api/) — Faireez provides a platform for managing and automating business processes via API.
+- [Faireez API](https://apis.io/apis/faireez/faireez-api/) — API for Faireez platform, referenced from the pricing and documentation pages.
 
 ### Published properties
 
@@ -98,7 +98,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://faireez.com/)
 - [Documentation](https://faireez.com/about-us/)
-- [Getting started](https://faireez.com/how-does-it-work/)
 - [Pricing](https://faireez.com/plans-pricing/)
 - [Sign up](https://register.faireez.com/)
 - [Terms of service](https://faireez.com/terms-and-conditions/)
@@ -106,7 +105,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.4** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 16.4** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -114,8 +113,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 59.1 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 51.5 |
 
 **Agent readiness 3.0** — human-only
 
@@ -148,7 +147,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/faireez/](https://apis.io/providers/faireez/).
 
